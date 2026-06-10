@@ -1,16 +1,73 @@
-## Hi there 👋
+# Hi 👋, I'm Amir Thaqef
 
-<!--
-**amirthaq/amirthaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 About Me
 
-Here are some ideas to get you started:
+* Computer Science Student
+* Sports Simulator Game Instructor
+* Interested in Software Development, Mobile Applications, and UI/UX Design
+* Currently learning Web Development, Mobile Development, and Database Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+
+### Languages
+
+* Java
+* Python
+* JavaScript
+* HTML
+* CSS
+
+### Tools & Technologies
+
+* Git & GitHub
+* Figma
+* Android Studio
+* MySQL
+* Firebase
+
+---
+
+## 🌱 Currently Learning
+
+* Mobile App Development
+* Full-Stack Web Development
+* UI/UX Design
+* Software Engineering
+
+---
+
+## 📂 Featured Projects
+
+### Eco-Friendly Mosquito Repellent App
+
+A mobile application that helps users discover environmentally friendly mosquito repellent products.
+
+### Marketplace Prototype
+
+A prototype system featuring user registration, merchant management, and modern user experience design.
+
+### Academic Projects
+
+Various projects involving software engineering, database systems, and application development.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/YOUR_USERNAME
+* LinkedIn: Add your LinkedIn profile
+* Email: Add your email
+
+---
+
+> "Learning never exhausts the mind. Every project is a chance to improve."
