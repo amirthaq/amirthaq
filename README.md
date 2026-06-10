@@ -64,9 +64,9 @@ Various projects involving software engineering, database systems, and applicati
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/YOUR_USERNAME
+* GitHub: https://github.com/amirthaq
 * LinkedIn: Add your LinkedIn profile
-* Email: Add your email
+* Email: a218705@siswa.ukm.edu.my
 
 ---
 
